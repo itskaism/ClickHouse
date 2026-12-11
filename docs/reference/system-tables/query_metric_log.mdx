@@ -500,6 +500,10 @@ It is safe to truncate or drop this table at any time.
 - `ProfileEvent_DistributedConnectionTries` ([UInt64](/reference/data-types/int-uint)) — Total count of distributed connection attempts.
 - `ProfileEvent_DistributedConnectionUsable` ([UInt64](/reference/data-types/int-uint)) — Total count of successful distributed connections to a usable server (with required table, but maybe stale).
 - `ProfileEvent_DistributedConnectionFailTry` ([UInt64](/reference/data-types/int-uint)) — Total count when distributed connection fails with retry.
+- `ProfileEvent_DistributedQueryTemporaryFilesRemoved` ([UInt64](/reference/data-types/int-uint)) — Number of temporary files of distributed queries that were removed.
+- `ProfileEvent_DistributedQueryTemporaryFilesRemovedByQuery` ([UInt64](/reference/data-types/int-uint)) — Number of temporary files of distributed queries that a query removed itself, because the background removal was off or had too many files to remove.
+- `ProfileEvent_DistributedQueryTemporaryFilesRemoveFailed` ([UInt64](/reference/data-types/int-uint)) — Number of temporary files of distributed queries that could not be removed.
+- `ProfileEvent_DistributedQueryTemporaryFilesNotRemovedAtShutdown` ([UInt64](/reference/data-types/int-uint)) — Number of temporary files of distributed queries that waited for removal when the server stopped.
 - `ProfileEvent_DistributedConnectionMissingTable` ([UInt64](/reference/data-types/int-uint)) — Number of times we rejected a replica from a distributed query, because it did not contain a table needed for the query.
 - `ProfileEvent_ParallelReplicasExcludedReplicaWithChangedTableSchema` ([UInt64](/reference/data-types/int-uint)) — Number of times a replica of plan-based parallel replicas was excluded from a query, because its table had a different schema from the one in the shipped plan.
 - `ProfileEvent_DistributedConnectionStaleReplica` ([UInt64](/reference/data-types/int-uint)) — Number of times we rejected a replica from a distributed query, because some table needed for a query had replication lag higher than the configured threshold.
@@ -665,6 +669,8 @@ It is safe to truncate or drop this table at any time.
 - `ProfileEvent_GatheredColumns` ([UInt64](/reference/data-types/int-uint)) — Number of columns gathered during the vertical stage of merges.
 - `ProfileEvent_MergedProjections` ([UInt64](/reference/data-types/int-uint)) — Number of projections merged (not rebuilt) during MergeTree merges.
 - `ProfileEvent_RebuiltProjections` ([UInt64](/reference/data-types/int-uint)) — Number of projections rebuilt from scratch during MergeTree merges.
+- `ProfileEvent_MergedTextIndexes` ([UInt64](/reference/data-types/int-uint)) — Number of text indexes merged (not rebuilt) during MergeTree merges.
+- `ProfileEvent_RebuiltTextIndexes` ([UInt64](/reference/data-types/int-uint)) — Number of text indexes rebuilt from scratch during MergeTree merges.
 - `ProfileEvent_MergedUncompressedBytes` ([UInt64](/reference/data-types/int-uint)) — Uncompressed bytes (for columns as they stored in memory) that was read for background merges. This is the number before merge.
 - `ProfileEvent_MergeWrittenRows` ([UInt64](/reference/data-types/int-uint)) — Number of rows written during the merge.
 - `ProfileEvent_MergeTotalMilliseconds` ([UInt64](/reference/data-types/int-uint)) — Total time spent for background merges

@@ -61,7 +61,6 @@
     "reference/settings/session-settings/distributed-index-analysis",
     "reference/settings/session-settings/distributed-plan",
     "reference/settings/session-settings/distributed-replica",
-    "reference/settings/session-settings/dynamic-disk",
     "reference/settings/session-settings/empty-result",
     "reference/settings/session-settings/enable",
     "reference/settings/session-settings/enable-blob-storage-log",

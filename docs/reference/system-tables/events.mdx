@@ -2292,6 +2292,22 @@ Number of data parts the coordinator assigned to a worker of a distributed query
 
 Number of the assigned data parts the worker keeps to read.
 
+### DistributedQueryTemporaryFilesNotRemovedAtShutdown {#distributedquerytemporaryfilesnotremovedatshutdown}
+
+Number of temporary files of distributed queries that waited for removal when the server stopped.
+
+### DistributedQueryTemporaryFilesRemoved {#distributedquerytemporaryfilesremoved}
+
+Number of temporary files of distributed queries that were removed.
+
+### DistributedQueryTemporaryFilesRemovedByQuery {#distributedquerytemporaryfilesremovedbyquery}
+
+Number of temporary files of distributed queries that a query removed itself, because the background removal was off or had too many files to remove.
+
+### DistributedQueryTemporaryFilesRemoveFailed {#distributedquerytemporaryfilesremovefailed}
+
+Number of temporary files of distributed queries that could not be removed.
+
 ### DistributedRejectedInserts {#distributedrejectedinserts}
 
 Number of times the INSERT of a block to a Distributed table was rejected with 'Too many bytes' exception due to high number of pending bytes.
@@ -4348,6 +4364,10 @@ Number of projections merged (not rebuilt) during MergeTree merges.
 
 Rows read for background merges. This is the number of rows before merge.
 
+### MergedTextIndexes {#mergedtextindexes}
+
+Number of text indexes merged (not rebuilt) during MergeTree merges.
+
 ### MergedUncompressedBytes {#mergeduncompressedbytes}
 
 Uncompressed bytes (for columns as they stored in memory) that was read for background merges. This is the number before merge.
@@ -5803,6 +5823,10 @@ Total (wall clock) time spent in processing (queries and other tasks) threads (n
 ### RebuiltProjections {#rebuiltprojections}
 
 Number of projections rebuilt from scratch during MergeTree merges.
+
+### RebuiltTextIndexes {#rebuilttextindexes}
+
+Number of text indexes rebuilt from scratch during MergeTree merges.
 
 ### RefreshableViewLockTableRetry {#refreshableviewlocktableretry}
 

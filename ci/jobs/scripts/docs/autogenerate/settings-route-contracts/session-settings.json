@@ -110,7 +110,6 @@
     {"prefix":"async_insert","mode":"token","target":"/reference/settings/session-settings/async-insert"},
     {"prefix":"azure_upload","mode":"token","target":"/reference/settings/session-settings/azure-upload"},
     {"prefix":"collect_hash","mode":"token","target":"/reference/settings/session-settings/collect-hash"},
-    {"prefix":"dynamic_disk","mode":"token","target":"/reference/settings/session-settings/dynamic-disk"},
     {"prefix":"empty_result","mode":"token","target":"/reference/settings/session-settings/empty-result"},
     {"prefix":"http_headers","mode":"token","target":"/reference/settings/session-settings/http-headers"},
     {"prefix":"iceberg_data","mode":"token","target":"/reference/settings/session-settings/iceberg-data"},
