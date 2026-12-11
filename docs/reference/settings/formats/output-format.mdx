@@ -1315,7 +1315,7 @@ Overrides the `Vortex` compression preset for individual top-level output column
 
 <VersionHistory rows={[{"id": "row-1","items": [{"label": "26.12"},{"label": "1"},{"label": "New setting to compress `Vortex` files in multiple threads. Before, the thread that writes the file compressed everything."}]}]}/>
 
-Compress the data of a `Vortex` file in up to [max_threads](/reference/settings/formats/other#max_threads) threads, the thread that writes the file included. The file is the same, byte for byte, as with the setting disabled, which compresses everything on the thread that writes the file.
+Compress the data of a `Vortex` file in up to [`max_threads`](/reference/settings/session-settings/max-threads#max_threads) threads, the thread that writes the file included. The file is the same, byte for byte, as with the setting disabled, which compresses everything on the thread that writes the file.
 
 ## output_format_vortex_string_as_string {#output_format_vortex_string_as_string}
 
